@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="sl">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="styles.css" />
+		<title>Volkswagen</title>
+	</head>
+	<body>
+		<header class="topbar">
+			<div class="nav-inner">
+				<a class="brand" href="./" aria-label="Volkswagen">
+					<svg
+						role="img"
+						id="vwLogo"
+						aria-label="Volkswagen"
+						xmlns="http://www.w3.org/2000/svg"
+						viewBox="0 0 24 24"
+						fill="currentColor"
+					>
+						<path
+							d="M12 22.586c-5.786 0-10.543-4.8-10.543-10.586 0-1.2.214-2.357.6-3.471l6.172 12c.085.171.171.3.385.3.215 0 .3-.129.386-.3l2.871-6.386c.043-.086.086-.129.129-.129.086 0 .086.086.129.129l2.914 6.386c.086.171.171.3.386.3.214 0 .3-.129.385-.3l6.172-12c.385 1.071.6 2.228.6 3.471-.043 5.786-4.8 10.586-10.586 10.586Zm0-13.329c-.086 0-.086-.086-.129-.128l-3.3-7.115a10.117 10.117 0 0 1 6.858 0l-3.3 7.115c-.043.042-.043.128-.129.128Zm-3.471 7.714c-.086 0-.086-.085-.129-.128L3 6.47c.943-1.542 2.314-2.828 3.9-3.728l3.814 8.228c.086.172.172.215.3.215h1.972c.128 0 .214-.043.3-.215l3.771-8.228c1.586.9 2.957 2.186 3.9 3.728L15.6 16.843c-.043.086-.086.128-.129.128-.085 0-.085-.085-.128-.128L13.286 12.3c-.086-.171-.172-.214-.3-.214h-1.972c-.128 0-.214.043-.3.214l-2.057 4.543c-.043.043-.043.128-.128.128ZM12 24c6.643 0 12-5.357 12-12S18.643 0 12 0 0 5.357 0 12s5.357 12 12 12Z"
+						></path>
+					</svg>
+				</a>
+				<nav class="navigation" aria-label="Glavna navigacija">
+					<a href="#" id="menuBtn" aria-controls="sideMenu" aria-expanded="false">Meni</a>
+					<a href="modeli.html">Modeli</a>
+					<a href="konfigurator.html">Na konfigurator</a>
+					<a href="zaloga.html">Vozila na zalogi in testna vožnja</a>
+				</nav>
+				<button class="search" type="button" aria-label="Iskanje">
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<circle cx="10.5" cy="10.5" r="6.5"></circle>
+						<path d="M15.2 15.2 21 21"></path>
+					</svg>
+				</button>
+			</div>
+			<a class="znak-feature-link" href="znak.html">
+				<span>Odkrij znak Volkswagen</span>
+				<svg viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M7 17 17 7M8 7h9v9"></path>
+				</svg>
+			</a>
+		</header>
+
+		<div class="menu-overlay" id="menuOverlay"></div>
+		<aside class="side-menu" id="sideMenu" aria-label="Meni" inert>
+			<div class="side-menu-head">
+				<button class="menu-close" id="menuClose" type="button" aria-label="Zapri meni">
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<path d="M6 6l12 12M18 6 6 18"></path>
+					</svg>
+				</button>
+			</div>
+
+			<nav class="side-menu-nav" aria-label="Meni">
+				<a class="menu-home" href="index.html">Domov</a>
+				<a class="menu-main" href="modeli.html">Modeli in konfigurator</a>
+				<a class="menu-main" href="zaloga.html">Vozila na zalogi &amp; Testna vožnja</a>
+
+				<div class="menu-secondary">
+					<a href="katalogi.html">Katalogi &amp; ceniki</a>
+					<a href="ponudbe.html">Aktualne ponudbe</a>
+					<a href="elektricna-hibridna.html">Električna in hibridna vozila</a>
+					<a href="servis.html">Servis in dopolnilna oprema</a>
+					<a href="podjetja.html">Volkswagen za podjetja</a>
+					<a href="znamka.html">Znamka in doživetja</a>
+					<a href="rabljena.html">Rabljena vozila Volkswagen</a>
+					<a href="znak.html">Znak Volkswagen (Bezierjeve krivulje)</a>
+				</div>
+			</nav>
+
+			<div class="menu-legal">
+				<a href="impresum.html">Impresum</a>
+				<a href="pravno-obvestilo.html">Pravno obvestilo</a>
+				<a href="varstvo-podatkov.html">Varstvo podatkov</a>
+				<a href="nastavitve-piskotkov.html">Nastavitve piškotkov</a>
+				<a href="politika-piskotkov.html">Politika piškotkov</a>
+				<a href="zvizgaci.html">Sistem zaščite zvižgačev</a>
+				<a href="varnost-izdelka.html">Informacije o varnosti izdelka</a>
+				<a href="dostopnost.html">Izjava o dostopnosti</a>
+				<a href="akt-eu-podatkih.html">Akt EU o podatkih</a>
+				<a href="preklic-storitev.html">Preklic digitalnih storitev</a>
+			</div>
+		</aside>
+
+		<main class="hero" id="hero">
+			<!-- Add more slides by copying a .slide block and changing the image / text -->
+			<div class="slides">
+				<div
+					class="slide active"
+					style="--img: url('img/VW_Range_Zima_2026_3840x2880_vstopni_03.jpg')"
+				>
+					<div class="hero-content">
+						<h1>Ponudba vredna zavijanja</h1>
+						<a class="cta" href="ponudba-zima.html">Več o ponudbi</a>
+					</div>
+				</div>
+				<div
+					class="slide"
+					style="--img: url('img/VWbanner-vstopni_Tayron2026_3840x2880.webp')"
+				>
+					<div class="hero-content">
+						<h1>Priložnost velikega formata</h1>
+						<p class="subtitle">
+							Do 8.000 EUR prihranka + dodatni 5 % finančni bonus.
+						</p>
+						<div class="cta-row">
+							<a class="cta" href="ponudba-tayron.html">Več o ponudbi</a>
+							<a class="cta" href="zaloga.html">Vozila Tayron na zalogi</a>
+							<a class="cta" href="model-tayron.html">Več o modelu</a>
+						</div>
+					</div>
+				</div>
+				<div
+					class="slide"
+					style="
+						--img: url('img/VW_Range_PromoJesen_2026_3840x2880_vstopni_.webp');
+					"
+				>
+					<div class="hero-content">
+						<h1>Pozabite na cene goriva in točite na naše stroške.</h1>
+						<div class="cta-row">
+							<a class="cta" href="ponudba-gorivo.html">Več o ponudbi</a>
+						</div>
+					</div>
+				</div>
+				<div class="slide" style="--img: url('img/DB2026AU00899_medium.webp')">
+					<div class="hero-content">
+						<h1>Novi ID. Tiguan</h1>
+						<p class="subtitle">Že v predprodaji!</p>
+						<div class="cta-row">
+							<a class="cta" href="konfigurator.html">Na konfigurator</a>
+							<a class="cta" href="model-id-tiguan.html">Več o modelu</a>
+						</div>
+					</div>
+				</div>
+				<div class="slide" style="--img: url('img/IDX0080_CMYK_V1.webp')">
+					<div class="hero-content">
+						<h1>Novi ID. Cross</h1>
+						<p class="subtitle">Dizajn nove dobe.</p>
+						<div class="cta-row">
+							<a class="cta" href="konfigurator.html">Na konfigurator</a>
+							<a class="cta" href="model-id-cross.html">Več o modelu</a>
+							<a class="cta" href="video-id-cross.html">Oglej si video posnetek</a>
+						</div>
+					</div>
+				</div>
+				<div class="slide solid-slide">
+					<div class="hero-content">
+						<h1>Novi ID. Polo</h1>
+						<p class="subtitle">Opremljen z več od pričakovanega.</p>
+						<div class="cta-row">
+							<a class="cta" href="konfigurator.html">Na konfigurator</a>
+							<a class="cta" href="model-id-polo.html">Več o modelu</a>
+						</div>
+					</div>
+				</div>
+				<div
+					class="slide"
+					style="--img: url('img/Ponudba-elekricnih-vozil.webp')"
+				>
+					<div class="hero-content">
+						<h1>Ponudba električnih vozil</h1>
+						<p class="subtitle">
+							Posebna priložnost za nakup električnih modelov ID. Polo, ID.3
+							Neo, ID.7 in ID.7 Tourer.
+						</p>
+						<div class="cta-row">
+							<a class="cta" href="ponudba-elektricna.html">Več o ponudbi</a>
+						</div>
+					</div>
+				</div>
+				<div
+					class="slide"
+					style="--img: url('img/VW_eHibridi_2026_3840x2880_novi_vstopni.webp')"
+				>
+					<div class="hero-content">
+						<h1>Akcijska ponudba priključnih hibridov</h1>
+						<p class="subtitle">
+							Priključni hibridi Tiguan, Tayron in Passat - zdaj na voljo po
+							izjemni ceni.
+						</p>
+						<div class="cta-row">
+							<a class="cta" href="ponudba-hibridi.html">Več o ponudbi</a>
+							<a class="cta" href="oglas-hibridi.html">Ogled oglasa</a>
+						</div>
+					</div>
+				</div>
+				<div
+					class="slide"
+					style="
+						--img: url('img/fahrerbonusid3id4id5touranpassatid7adobestock469252561.webp');
+					"
+				>
+					<div class="hero-content">
+						<h1>Službena vozila podjetja Porsche Slovenija</h1>
+						<div class="cta-row">
+							<a class="cta" href="sluzbena-vozila.html">Na seznam vozil</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="carousel-controls">
+				<button class="play" id="playBtn" type="button" aria-label="Premor">
+					<svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true">
+						<path d="M9 7v10M15 7v10"></path>
+					</svg>
+					<svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true">
+						<path d="M8.5 6.5v11l9-5.5z"></path>
+					</svg>
+				</button>
+				<div
+					class="dots"
+					id="dots"
+					role="tablist"
+					aria-label="Diapozitivi"
+				></div>
+			</div>
+		</main>
+		<script src="script.js"></script>
+	</body>
+</html>
